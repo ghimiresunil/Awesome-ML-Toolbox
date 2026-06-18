@@ -280,6 +280,7 @@ Here’s a curated list of the tools and resources that support my tech journey.
 - [Flower](https://flower.readthedocs.io/en/latest/config.html#command-line): Real-time monitoring using Celery Events
 - [fairscale](https://github.com/facebookresearch/fairscale): PyTorch extensions for high performance and large scale training.
 - [fugue](https://fugue-tutorials.readthedocs.io/tutorials/fugue_sql/syntax.html): SQL for Pandas, Spark, and Dask DataFrames
+- [Future AGI](https://github.com/future-agi/future-agi): Open-source platform to simulate, evaluate, trace, guardrail, route, and optimize LLM and AI agent apps in one feedback loop, so agents don't just get monitored, they self-improve. Self-hostable. Apache-2.0.
 - [gdal](https://pypi.org/project/GDAL/): GDAL: Geospatial Data Abstraction Library
 - [gensim](https://pypi.org/project/gensim/): Topic modelling, document indexing and similarity retrieval with large corpora.
 - [gpt-index](https://gpt-index.readthedocs.io/en/latest/index.html): Central interface to connect your LLM’s with external data.
