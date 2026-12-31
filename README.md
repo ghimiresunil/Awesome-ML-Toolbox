@@ -440,6 +440,7 @@ Here’s a curated list of the tools and resources that support my tech journey.
 - [yaml](https://pyyaml.org/wiki/PyYAMLDocumentation): YAML parser and emitter for Python
 
 ## 23. Evals
+- [AI Behavior Cartography](https://github.com/neomundi-io/ai-behavior-cartography): Publishes a reproducible TruthfulQA study with pseudonymous model profiles and two judges.
 - [athina-evals](https://github.com/athina-ai/athina-evals): Python SDK for running evaluations on LLM generated responses
 - [deepeval](https://github.com/confident-ai/deepeval): The LLM Evaluation Framework
 - [geval](https://github.com/nlpyang/geval): Code for paper "G-Eval: NLG Evaluation using GPT-4 with Better Human Alignment"
